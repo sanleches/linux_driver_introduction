@@ -64,3 +64,10 @@ These examples run in kernel space. A bug can crash the machine or require a reb
 ## Helper Commands
 
 `commands.sh` is a quick-reference command sheet, not a script intended to be executed directly.
+
+
+## Licensing
+
+MITNC-1.0 applies only to Santiago Ugarte’s Markdown documentation (*.md)
+and standalone shell scripts (*.sh). Kernel module code remains under the GPL.
+This license does not change the terms of any other files or third-party material. See [LICENSE](LICENSE).
